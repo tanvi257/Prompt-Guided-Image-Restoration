@@ -1,0 +1,7 @@
+sigma,probe_accuracy,mean_psnr,split,pred_as_noisy,pred_as_rainy,pred_as_hazy
+15,0.7633,,in-distribution,,,
+25,0.7633,,in-distribution,,,
+50,0.7633,,in-distribution,,,
+75,0.4900,17.1857,ood,0.4900,0.2400,0.2700
+100,0.4600,16.0702,ood,0.4600,0.2200,0.3200
+125,0.4600,15.1643,ood,0.4600,0.1500,0.3900
