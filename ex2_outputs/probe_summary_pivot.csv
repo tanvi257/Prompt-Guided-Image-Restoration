@@ -1,0 +1,7 @@
+embedding,Dummy (baseline),Linear SVM,Logistic Regression,MLP (32 hidden)
+prompt1 (gap_output),0.3300,0.8633,0.8600,0.8133
+prompt1 (softmax_weights),0.3300,0.8667,0.8733,0.6967
+prompt2 (gap_output),0.3300,0.6867,0.6967,0.6600
+prompt2 (softmax_weights),0.3300,0.6833,0.7067,0.6600
+prompt3 (gap_output),0.3300,0.6500,0.6467,0.6667
+prompt3 (softmax_weights),0.3300,0.6600,0.6533,0.6233
